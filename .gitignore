@@ -1,0 +1,20 @@
+# Runtime state, secrets & temporary files (never commit)
+data/
+config.json
+*.log
+*.log.*
+state/
+media/
+bot-workspace/
+sessions.json
+ipc-token
+web-image-token
+
+# Local OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+*.tmp

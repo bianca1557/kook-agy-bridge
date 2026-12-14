@@ -1,0 +1,31 @@
+{
+  "name": "kook-agy-bridge",
+  "version": "1.0.0",
+  "description": "Zero-dependency KOOK to Antigravity (Gemini) & OpenAI GPT Image chat bridge with a fail-closed tool sandbox.",
+  "type": "module",
+  "license": "MIT",
+  "author": "bianca1557",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bianca1557/kook-agy-bridge.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/standalone-daemon.mjs",
+    "test": "node --test test/kook-bridge.test.mjs",
+    "check": "node -e \"import('node:fs').then(async fs=>{const cp=await import('node:child_process');const files=[...fs.readdirSync('src').map(f=>'src/'+f),'sandbox/.agents/guard-hook.mjs','test/kook-bridge.test.mjs'];for(const f of files){cp.execFileSync(process.execPath,['--check',f],{stdio:'inherit'});}console.log('Syntax OK:',files.length,'files');})\""
+  },
+  "keywords": [
+    "kook",
+    "bot",
+    "antigravity",
+    "gemini",
+    "codex",
+    "gpt-image",
+    "mcp",
+    "sandbox",
+    "nodejs"
+  ]
+}

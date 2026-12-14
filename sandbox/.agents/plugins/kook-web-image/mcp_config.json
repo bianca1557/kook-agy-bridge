@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "web-image": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/../../../../src/mcp-web-image.mjs"
+      ]
+    }
+  }
+}

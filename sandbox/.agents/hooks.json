@@ -1,0 +1,16 @@
+{
+  "kook-worker-sandbox": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .agents/guard-hook.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

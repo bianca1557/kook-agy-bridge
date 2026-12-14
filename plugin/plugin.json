@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kook-bridge",
+  "displayName": "KOOK Bridge",
+  "version": "1.0.0",
+  "author": "bianca1557",
+  "description": "Zero-dependency KOOK single-channel chat bridge for Antigravity (Gemini) and OpenAI GPT Image with a fail-closed tool sandbox."
+}

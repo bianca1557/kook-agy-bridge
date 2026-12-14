@@ -1,0 +1,13 @@
+{
+  "kookBotToken": "REPLACE_WITH_YOUR_KOOK_BOT_TOKEN",
+  "channelId": "",
+  "ownerUserId": "",
+  "allowedUserIds": [],
+  "model": "gemini-4-hydrogen-medium",
+  "imageEngine": "gpt",
+  "silentMode": false,
+  "maxTurns": 30,
+  "idleResetMinutes": 55,
+  "turnTimeoutSeconds": 240,
+  "lockPort": 47831
+}

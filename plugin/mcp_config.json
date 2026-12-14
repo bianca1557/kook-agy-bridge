@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "daemon": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/../src/mcp-kook-daemon.mjs"
+      ]
+    }
+  }
+}

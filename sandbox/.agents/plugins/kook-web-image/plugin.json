@@ -1,0 +1,5 @@
+{
+  "name": "kook-web-image",
+  "version": "1.0.0",
+  "description": "Sandbox MCP tools for KOOK chat: web_fetch, GPT Image generation, SVG rendering, workspace files, and bot info."
+}
